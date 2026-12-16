@@ -1,28 +1,28 @@
-print("*** Arvu numbrid ***")
+print("*** Arvu numbrid ***") # puudus " 
 print()
 
 while True:
     try:
-        arv = abs(int(input("Sisesta täisarv => ")))
+        arv = abs(int(input("Sisesta tÃ¤isarv => "))) #puudus sulg 
         break
-    except ValueError:
-        print("See ei ole täisarv")
+    except ValueError: #puudus koolon
+        print("See ei ole tÃ¤isarv")
 
-if arv == 0:
-    print("Nulliga pole mõtet midagi teha")
+if arv == 0: # peab olema ==
+    print("Nulliga pole mÃµtet midagi teha") 
 else:
     kogus = 0
-    summa = 0
+    summa = 0 #peab olema ainult =
     suurim = 0
     b = arv
     while b > 0:
         number = b % 10
-        summa += number
+        summa += number #peab olema +=
         kogus += 1
         if number > suurim:
             suurim = number
-        b = b // 10
-    print("Arvus on", kogus, "numbrit")
+        b = b // 10 # rida peab vahetama
+    print("Arvus on", kogus, "numbrit") # kogus muutus
     print("Numbrite summa:", summa)
     print("Suurim number:", suurim)
 
